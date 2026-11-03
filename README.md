@@ -39,19 +39,6 @@ I am a software engineering student at the College of Computer Technology Tripol
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rdn91&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Radwan's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdn91&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rdn91&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 - 🌍 **Portfolio:** [radwandoufan.com](https://radwandoufan.com)
