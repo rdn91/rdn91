@@ -1,45 +1,53 @@
 # Hi there, I'm Radwan 👋
 
-### Software Engineering Student @ CCTT | Full-Stack, Python & Linux Systems
+**Software Engineering Student @ CCTT | Full-Stack Web Developer & Systems Architect**
 
-I am a software engineering student at the College of Computer Technology Tripoli focused on building practical, real-world software and hands-on systems infrastructure. I bridge low-level systems and hardware constraints with modern web and backend tooling.
-
----
-
-## 🚀 Featured Projects & Milestones
-
-- **[cloudcrochet.ly](https://cloudcrochet.ly)** — Full-stack, responsive web application for a local bespoke business featuring PostgreSQL/Supabase database schemas, authentication, and mobile-optimized performance.
-- **Bare-Metal Linux Homelab** — 24/7 dedicated Debian server running containerized local services, reverse proxy routing, and automated data processing workflows.
-- **Ai4LY National Codathon 2026** — Selected among ~30 developers nationwide across 5 teams by the Libya AI Forum to design and prototype an AI-assisted application under strict hackathon deadlines.
-- **Hardware & Microcontroller Builds** — Custom BLE remote systems and embedded workflows integrating microcontrollers (Arduino/ESP32) with practical software logic.
+I'm a software engineering student at the **College of Computer Technology Tripoli** focused on building fast, reliable web apps, privacy-first mobile tools, and the Linux infrastructure behind them. I bridge low-level systems and hardware constraints with modern web and backend tooling.
 
 ---
 
-## 🛠️ Tech Stack & Systems
+### 🚀 Featured Client & Web Projects
 
-**Languages & Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Infrastructure, Systems & Databases**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Embedded & Hardware**  
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
+- **[cloudcrochet.ly](https://cloudcrochet.ly)** — Full-stack e-commerce storefront for a handmade crochet brand featuring a shop, courses, workshops, custom orders, and reviews synced live from Supabase.
+  *`Supabase` • `PostgreSQL` • `Vanilla JS` • `HTML/CSS`*
+- **[ekostore.ly](https://ekostore.ly)** — High-performance, Arabic-first online store for makeup, fashion, and accessories running on a custom async FastAPI backend with SQLite.
+  *`FastAPI` • `Python` • `SQLite` • `Vanilla JS`*
+- **[mohamedthabet.com](https://mohamedthabet.com)** — Client portfolio for a machine learning and simulation engineer featuring interactive, live in-browser canvas demos.
+  *`HTML/CSS` • `JavaScript` • `Canvas` • `Responsive Design`*
 
 ---
 
-## 🌐 Connect With Me
+### 📱 Apps, Homelab & Open Source
+
+- **Organiza** — Privacy-first focus and habits app that pauses distracting apps, tracks routines, and keeps your data encrypted on-device.
+  *`Kotlin` • `Compose Multiplatform` • `Android` • `SQLCipher` • `Supabase` • `Groq`*
+- **Salah** — Free, open-source Android prayer app that plays the adhan and holds your phone until you pray.
+  *`Kotlin` • `Jetpack Compose` • `SQLite` • `GitHub Actions` • `GitHub Pages`*
+- **Self-Hosted Linux Homelab** — Recycled HP ProBook 450 G4 running headless Debian with 20+ containerized services (Jellyfin, Immich, Nextcloud, Pi-hole, Prometheus, Grafana, Loki, Uptime Kuma) replacing paid cloud subscriptions, with MergerFS storage and locked-down remote access over Tailscale and WireGuard.
+  *`Debian` • `Docker` • `Portainer` • `Nginx` • `Tailscale` • `Grafana`*
+- **BLE RC Car** — 4WD robot car controlled directly from the browser over Web Bluetooth using an Arduino Uno R4 WiFi, L293D motor shield, and ISD1820 voice module with isolated 18650 power.
+  *`Arduino Uno R4 WiFi` • `C++` • `Bluetooth LE` • `Web Bluetooth`*
+
+---
+
+### 🏆 Milestones & Certifications
+
+- **Ai4LY National Codathon (Oct 2026)** — Selected among ~30 developers nationwide across 5 teams by the Libya AI Forum for prompt engineering and LLM dataset evaluation under strict hackathon deadlines.
+- **McKinsey.org Forward Program (Jun 2026)** — Completed coursework in problem solving, communication, and adaptation.
+- **EF SET English Certificate (May 2026)** — C1 Advanced (65/100).
+
+---
+
+### 🛠️ Tech Stack & Systems
+
+- **Languages & Frameworks:** Python, Kotlin, JavaScript, C++, SQL, HTML/CSS, Jetpack Compose, Compose Multiplatform, Astro, Next.js, Tailwind CSS
+- **Backend & Databases:** FastAPI, Supabase, PostgreSQL, SQLite, SQLCipher, Groq API
+- **Infrastructure & Ops:** Linux (Debian/Ubuntu), Docker, Portainer, Nginx, Tailscale, WireGuard, Pi-hole, Prometheus, Grafana, Loki, GitHub Actions
+- **Embedded & Hardware:** Arduino (Uno R4 WiFi), ESP32, Bluetooth LE / Web Bluetooth
+
+---
+
+### 🌐 Connect With Me
 
 - 🌍 **Portfolio:** [radwandoufan.com](https://radwandoufan.com)
 - 💼 **LinkedIn:** [linkedin.com/in/radwandoufan](https://linkedin.com/in/radwandoufan)
